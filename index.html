@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glimmer Accessories</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <div class="container nav">
+
+            <div class="logo" data-i18n="logoName">
+                Glimmer Accessories
+            </div>
+
+            <ul>
+                <li><a href="#" id="nav-home" data-i18n="navHome">الرئيسية</a></li>
+                <li><a href="#products" id="nav-products" data-i18n="navProducts">المنتجات</a></li>
+                <li><a href="#about" id="nav-about" data-i18n="navAbout">من نحن</a></li>
+                <li><a href="#contact" id="nav-contact" data-i18n="navContact">تواصل معنا</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <button id="theme-toggle" type="button" class="btn btn-outline" data-i18n="themeDark">الوضع الليلي</button>
+                <button id="language-toggle" type="button" class="btn btn-outline" aria-label="اختيار اللغة" data-i18n="langArabic">عربي</button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1 id="hero-title" data-i18n="heroTitle">
+                تألقي كل يوم ✨
+            </h1>
+
+            <p id="hero-desc" data-i18n="heroDesc">
+                أحدث تشكيلات الإكسسوارات بأفضل جودة.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="btn" id="hero-shop" data-i18n="heroShop">تسوق الآن</a>
+                <button id="open-custom" type="button" class="btn btn-outline" data-i18n="heroCustom">طلب مخصص</button>
+                <button id="open-admin" type="button" class="btn btn-outline" data-i18n="heroAdmin">إدارة المنتجات</button>
+                <a href="https://wa.me/201151620711" class="btn btn-outline" id="hero-whatsapp" data-i18n="heroWhatsApp">واتساب</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Products -->
+
+    <section class="products" id="products">
+
+        <div class="container">
+
+            <h2 id="featured-products-title" data-i18n="featuredProductsTitle">المنتجات المميزة</h2>
+
+            <div class="product-grid" id="product-grid"></div>
+
+            <div class="order-panel">
+                <h3 id="order-panel-title" data-i18n="orderPanelTitle1">اطلب أكثر من منتج مرة واحدة</h3>
+                <p id="order-panel-desc" data-i18n="orderPanelDesc">حدد المنتجات التي تحبها ثم اضغط زر "اطلب المنتجات المحددة" لإرسال كل تفاصيل الطلب على واتساب.</p>
+                <button id="order-selected" type="button" class="btn" data-i18n="orderSelectedBtn">اطلب المنتجات المحددة</button>
+
+                <h3 id="custom-order-title" data-i18n="orderPanelTitle2">طلب مخصص</h3>
+                <textarea id="custom-request" placeholder="اكتب طلبك المخصص هنا، مثلاً تصميم خاص أو طلب معين..." data-i18n-placeholder="customRequestPlaceholder"></textarea>
+                <button id="custom-order" type="button" class="btn btn-outline">
+                    <span data-i18n="customOrderBtn">إرسال الطلب الخاص</span>
+                    <i class="fab fa-whatsapp" style="margin-inline-start:8px;"></i>
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+
+    <section class="about" id="about">
+
+        <div class="container">
+
+            <h2 id="about-title" data-i18n="aboutTitle">لماذا JANA ؟</h2>
+
+            <div class="features">
+
+                <div class="feature">
+                    <i class="fas fa-gem"></i>
+                    <h3 data-i18n="featureQuality">جودة عالية</h3>
+                </div>
+
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3 data-i18n="featureDelivery">شحن سريع</h3>
+                </div>
+
+                <div class="feature">
+                    <i class="fas fa-heart"></i>
+                    <h3 data-i18n="featureDesign">تصميمات عصرية</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section class="contact" id="contact">
+
+        <div class="container">
+
+            <h2 id="contact-title" data-i18n="contactTitle">تواصل معنا</h2>
+
+            <div class="social-buttons">
+                <a href="https://wa.me/201151620711" class="btn btn-social" target="_blank" rel="noopener">
+                    <i class="fab fa-whatsapp"></i>
+                    <span data-i18n="whatsappBtn">واتساب</span>
+                </a>
+                <a href="https://www.tiktok.com/@glimmer_accessories0?_r=1&_t=ZS-97Tfa5337jN" class="btn btn-social" target="_blank" rel="noopener">
+                    <i class="fab fa-tiktok"></i>
+                    <span data-i18n="tiktokBtn">تيك توك</span>
+                </a>
+                <a href="https://www.instagram.com/glimmer.accessories.1?utm_source=qr&igsh=aHlubWllNnlzeHE3" class="btn btn-social" target="_blank" rel="noopener">
+                    <i class="fab fa-instagram"></i>
+                    <span data-i18n="instagramBtn">إنستجرام</span>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p id="footer-text" data-i18n="footerText">
+            © 2026 JANA Accessories
+        </p>
+
+    </footer>
+
+    <!-- Product Image Modal -->
+    <div id="product-modal" class="product-modal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" data-i18n-aria="closeModalAria">&times;</button>
+            <img class="modal-img" src="" alt="">
+            <div class="modal-caption"></div>
+        </div>
+    </div>
+
+    <!-- Admin Modal -->
+    <div id="admin-modal" class="product-modal" aria-hidden="true">
+        <div class="modal-content admin-modal-content">
+            <button class="modal-close" data-i18n-aria="closeModalAria">&times;</button>
+            <div class="admin-modal-body">
+                <div id="admin-login-section" class="admin-section">
+                    <h2 id="admin-login-title" data-i18n="adminLoginTitle">دخول مالك المتجر</h2>
+                    <p id="admin-login-desc" data-i18n="adminLoginDesc">استخدم كلمة المرور لإضافة منتجات جديدة.</p>
+                    <input id="admin-password" type="password" placeholder="كلمة المرور" aria-label="كلمة المرور" data-i18n-placeholder="adminPasswordPlaceholder">
+                    <button id="admin-login-btn" type="button" class="btn" data-i18n="adminLoginBtn">دخول</button>
+                </div>
+                <div id="admin-panel-section" class="admin-section hidden">
+                    <div class="admin-header">
+                        <h2 id="admin-panel-title" data-i18n="adminPanelTitle">إضافة منتج جديد</h2>
+                        <button id="admin-logout-btn" type="button" class="btn btn-outline" data-i18n="adminLogoutBtn">خروج</button>
+                    </div>
+                    <form id="admin-product-form">
+                        <input id="admin-product-name" type="text" placeholder="اسم المنتج" required data-i18n-placeholder="productNamePlaceholder">
+                        <input id="admin-product-price" type="number" min="1" placeholder="السعر بالعملة المحلية" required data-i18n-placeholder="productPricePlaceholder">
+                        <textarea id="admin-product-description" placeholder="تفاصيل المنتج" data-i18n-placeholder="productDescriptionPlaceholder"></textarea>
+                        <label class="file-field">
+                            <span data-i18n="uploadImageText">تحميل صورة المنتج</span>
+                            <input id="admin-image-input" type="file" accept="image/*">
+                        </label>
+                        <img id="admin-image-preview" class="admin-image-preview hidden" src="" alt="معاينة صورة المنتج" data-i18n-alt="adminImagePreviewAlt">
+                        <div class="admin-form-actions">
+                            <button id="admin-add-product" type="button" class="btn" data-i18n="addProductBtn">إضافة المنتج</button>
+                            <button id="admin-cancel-edit" type="button" class="btn btn-outline hidden" data-i18n="cancelEditBtn">إلغاء التعديل</button>
+                        </div>
+                    </form>
+                    <p id="admin-status" class="admin-status"></p>
+                    <div class="admin-list-section">
+                        <h3 id="admin-list-title" data-i18n="adminListTitle">منتجات المتجر</h3>
+                        <div id="admin-product-list" class="admin-product-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
